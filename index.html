@@ -1,0 +1,578 @@
+<!doctype html>
+<html>
+<head>
+  <title>WALMOL AUTO IMPORT</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="./output.css" rel="stylesheet">
+  <link rel="stylesheet" href="./CSS/style.css">
+</head>
+<body>
+
+
+
+    <!-- NAVBAR -->
+<nav class="fixed top-0 left-0 right-0 z-50 bg-black shadow-md">
+
+    <div class="max-w-7xl mx-auto flex justify-between items-center px-6 lg:px-10 py-4">
+
+        <!-- Logo -->
+        <a href="#">
+            <img src="./IMG/logo/logo.png" alt="Logo Walmol" class="w-36 md:w-44 lg:w-52">
+        </a>
+
+        
+        <div class="hidden md:flex items-center gap-6 lg:gap-10 text-white text-lg font-bold">
+
+            <a href="./index.html" class="hover:text-blue-600 transition">
+                INICIO
+            </a>
+
+            <a href="./vehiculos.html" class="hover:text-blue-600 transition">
+                VEHÍCULOS
+            </a>
+
+            <a href="./nosotros.html" class="hover:text-blue-600 transition">
+                NOSOTROS
+            </a>
+
+            <a href="./financiamiento.html" class="hover:text-blue-600 transition">
+                FINANCIAMIENTO
+            </a>
+
+            <a href="./Contactos.html"
+                class="bg-blue-600 hover:bg-blue-700 text-white px-6 py-2 rounded-lg transition">
+                CONTACTO
+            </a>
+
+        </div>
+
+        <!-- Boton Hamburguesa -->
+        <button
+            id="menu-btn"
+            class="md:hidden text-white text-4xl cursor-pointer">
+
+            ☰
+
+        </button>
+
+    </div>
+
+    <!-- Menu Movil -->
+    <div
+        id="menu-mobile"
+        class="hidden md:hidden bg-zinc-900 border-t border-zinc-800">
+
+        <a href="./index.html"
+            class="block px-6 py-4 text-white hover:bg-zinc-800 transition">
+            INICIO
+        </a>
+
+        <a href="./vehiculos.html"
+            class="block px-6 py-4 text-white hover:bg-zinc-800 transition">
+            VEHÍCULOS
+        </a>
+
+        <a href="./nosotros.html"
+            class="block px-6 py-4 text-white hover:bg-zinc-800 transition">
+            NOSOTROS
+        </a>
+
+        <a href="./financiamiento.html"
+            class="block px-6 py-4 text-white hover:bg-zinc-800 transition">
+            FINANCIAMIENTO
+        </a>
+
+        <a href="./Contactos.html"
+            class="block px-6 py-4 bg-blue-600 hover:bg-blue-700 text-white transition">
+            CONTACTO
+        </a>
+
+    </div>
+
+</nav>
+
+<!-- HERO -->
+<header class="bg-linear-to-b from-black via-zinc-950 to-black min-h-screen flex items-center justify-center px-6 py-24 overflow-hidden">
+
+    <div class="max-w-7xl mx-auto grid lg:grid-cols-2 items-center gap-16">
+
+        <!-- Texto -->
+        <div class="text-center lg:text-left animate-left">
+
+            <h1 class="text-4xl sm:text-5xl lg:text-7xl font-extrabold text-white leading-tight">
+                Encuentra el vehículo que siempre has soñado.
+            </h1>
+
+            <p class="animate-delay-1 mt-6 text-gray-400 text-lg leading-8 max-w-xl mx-auto lg:mx-0">
+                En <span class="text-white font-semibold">WALMOL Auto Import</span> te ofrecemos vehículos de calidad, financiamiento y un servicio que te acompaña en cada paso de tu compra.
+            </p>
+
+            <div class="animate-delay-2 mt-10 flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
+
+                <a href="./vehiculos.html"
+                    class="bg-blue-600 hover:bg-blue-700 text-white font-semibold px-8 py-4 rounded-xl transition duration-300 hover:scale-105 shadow-lg">
+                    Ver Vehículos
+                </a>
+
+                <a href="./Contactos.html"
+                    class="border border-blue-600 text-blue-500 hover:bg-blue-600 hover:text-white font-semibold px-8 py-4 rounded-xl transition duration-300 hover:scale-105">
+                    Contáctanos
+                </a>
+
+            </div>
+
+        </div>
+
+        <!-- Imagen -->
+        <div class="hidden lg:flex justify-center animate-right">
+
+            <img
+                src="./IMG/fondo/SaveClip.App_720259594_17947891725192606_1353261241007093909_n_960.png"
+                alt="Vehículo"
+                class="max-w-2xl object-contain drop-shadow-[0_20px_50px_rgba(37,99,235,0.45)]">
+
+        </div>
+
+    </div>
+
+</header>
+
+
+
+
+
+<main>
+
+    <h2 class="text-2xl ml-32 mt-20 font-bold">Vehiculos recientes</h2>
+
+    <div class="max-w-7xl mx-auto px-6 py-10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
+
+        <a href="#" class="bg-zinc-900 rounded-xl overflow-hidden shadow-lg hover:scale-105 transition duration-300">
+            <img src="./IMG/carros/HONDA CIVIC 2020.jpg" alt="Vehículo" class="w-full h-56 object-cover">
+
+            <div class="p-6">
+                <h4 class="text-xl font-bold text-white mb-2">HONDA CIVIC 2020</h4>
+                <p class="text-gray-400">Automático • Gasolina • 25,000 km</p>
+            </div>
+        </a>
+
+        <a href="#" class="bg-zinc-900 rounded-xl overflow-hidden shadow-lg hover:scale-105 transition duration-300">
+            <img src="./IMG/carros/HONDA CRV 2021 EX-LEATHER.jpg" alt="Vehículo" class="w-full h-56 object-cover">
+
+            <div class="p-6">
+                <h4 class="text-xl font-bold text-white mb-2">HONDA CRV 2021 EX-LEATHER</h4>
+                <p class="text-gray-400">Automático • Gasolina • 32,000 km</p>
+            </div>
+        </a>
+
+        <a href="#" class="bg-zinc-900 rounded-xl overflow-hidden shadow-lg hover:scale-105 transition duration-300">
+            <img src="./IMG/carros/SaveClip.App_729805301_18596415463005941_3258114838700809761_n.jpg" alt="Vehículo" class="w-full h-56 object-cover">
+
+            <div class="p-6">
+                <h4 class="text-xl font-bold text-white mb-2">MERCEDES-BENZ GLE 53 AMG COUPE PLUS 2021</h4>
+                <p class="text-gray-400">Automático • Gasolina • 10,000 km</p>
+            </div>
+        </a>
+
+        <a href="#" class="bg-zinc-900 rounded-xl overflow-hidden shadow-lg hover:scale-105 transition duration-300">
+            <img src="./IMG/carros/TESHLA CYBERTRUCK 2024.jpg" alt="Vehículo" class="w-full h-56 object-cover">
+
+            <div class="p-6">
+                <h4 class="text-xl font-bold text-white mb-2">TESLA CYBERTRUCK 2024</h4>
+                <p class="text-gray-400">SUV • Automático • 18,000 km</p>
+            </div>
+        </a>
+
+        <a href="#" class="bg-zinc-900 rounded-xl overflow-hidden shadow-lg hover:scale-105 transition duration-300">
+            <img src="./IMG/carros/ERCEDES-BENZ G-550 2020.jpg" alt="Vehículo" class="w-full h-56 object-cover">
+
+            <div class="p-6">
+                <h4 class="text-xl font-bold text-white mb-2">MERCEDES-BENZ G-550 2020</h4>
+                <p class="text-gray-400">SUV • Automático • 28,000 km</p>
+            </div>
+        </a>
+
+        <a href="#" class="bg-zinc-900 rounded-xl overflow-hidden shadow-lg hover:scale-105 transition duration-300">
+            <img src="./IMG/carros/BMW X6 xDRIVE40i.jpg" alt="Vehículo" class="w-full h-56 object-cover">
+
+            <div class="p-6">
+                <h4 class="text-xl font-bold text-white mb-2">BMW X6 xDRIVE40i 2021</h4>
+                <p class="text-gray-400">SUV • Automático • 40,000 km</p>
+            </div>
+        </a>
+
+        <a href="#" class="bg-zinc-900 rounded-xl overflow-hidden shadow-lg hover:scale-105 transition duration-300">
+            <img src="./IMG/carros/Mercedes Benz A220.jpg" alt="Vehículo" class="w-full h-56 object-cover">
+
+            <div class="p-6">
+                <h4 class="text-xl font-bold text-white mb-2">Mercedes Benz A220 2019</h4>
+                <p class="text-gray-400">SUV • Automático • 22,000 km</p>
+            </div>
+        </a>
+
+        <a href="#" class="bg-zinc-900 rounded-xl overflow-hidden shadow-lg hover:scale-105 transition duration-300">
+            <img src="./IMG/carros/McLaren 570.jpg" alt="Vehículo" class="w-full h-56 object-cover">
+
+            <div class="p-6">
+                <h4 class="text-xl font-bold text-white mb-2">McLaren 570 2016</h4>
+                <p class="text-gray-400">Automático • Gasolina • 16,000 km</p>
+            </div>
+        </a>
+
+    </div>
+
+    <div class="flex justify-center mb-20">
+        <a href="./vehiculos.html" class="text-black px-6 py-2 border-2 border-black transition font-medium hover:font-black">VER TODO LOS VEHICULOS</a>
+    </div>
+</main>
+
+
+
+<!-- CLIENTES DESTACADOS -->
+<section class="bg-zinc-950 py-20 mb-20">
+
+    <div class="max-w-7xl mx-auto px-6">
+
+       
+        <div class="text-center mb-14">
+            <h2 class="text-5xl font-bold text-white">
+                Clientes Destacados
+            </h2>
+
+            <p class="text-gray-400 mt-3">
+                Clientes que confiaron en WALMOL Auto Import.
+            </p>
+        </div>
+
+        
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+            <div class="bg-zinc-900 rounded-2xl overflow-hidden shadow-lg hover:-translate-y-2 transition duration-300">
+                <img src="./IMG/clientes destacados/yailinlamasviral.jpg"
+                    alt="Cliente"
+                    class="w-full h-72 object-cover">
+
+                <div class="p-6 text-center">
+                    <h3 class="text-2xl font-bold text-white">yailinlamasviral</h3>
+                    <p class="text-blue-500 mt-2">McLaren  650s </p>
+                    <p class="text-gray-400 mt-4">
+                        @yailinlamasviral Gracias por confiar en nosotros nuevamente.
+                    </p>
+                </div>
+            </div>
+
+
+            <div class="bg-zinc-900 rounded-2xl overflow-hidden shadow-lg hover:-translate-y-2 transition duration-300">
+                <img src="./IMG/clientes destacados/etervidos.jpg"
+                    alt="Cliente"
+                    class="w-full h-72 object-cover">
+
+                <div class="p-6 text-center">
+                    <h3 class="text-2xl font-bold text-white">Etervidos</h3>
+                    <p class="text-blue-500 mt-2">Mercedes-Benz GLE 350 AMG 2020</p>
+                    <p class="text-gray-400 mt-4">
+                        Cliente más que satisfecho con su nueva Mercedes-Benz GLE 350 AMG 2020, @etervidos gracias por preferirnos y confiar en nosotros.
+                    </p>
+                </div>
+            </div>
+
+            <div class="bg-zinc-900 rounded-2xl overflow-hidden shadow-lg hover:-translate-y-2 transition duration-300">
+                <img src="./IMG/clientes destacados/laperversa.png"
+                    alt="Cliente"
+                    class="w-full h-72 object-cover">
+
+                <div class="p-6 text-center">
+                    <h3 class="text-2xl font-bold text-white">laperversa</h3>
+                    <p class="text-blue-500 mt-2">HONDA CRV 2026 EXL</p>
+                    <p class="text-gray-400 mt-4">
+                        Cliente más que satisfecha con su nueva Honda Crv 2026 EXL @laperversa gracias por preferirnos y confiar en nosotros.
+                    </p>
+                </div>
+            </div>
+
+            <div class="bg-zinc-900 rounded-2xl overflow-hidden shadow-lg hover:-translate-y-2 transition duration-300">
+                <img src="./IMG/clientes destacados/kevin_roa.jpg"
+                    alt="Cliente"
+                    class="w-full h-72 object-cover">
+
+                <div class="p-6 text-center">
+                    <h3 class="text-2xl font-bold text-white">kevin_roa</h3>
+                    <p class="text-blue-500 mt-2">Lamborghini Huracan LP610</p>
+                    <p class="text-gray-400 mt-4">
+                        @kevin_roa más que complacido, muchísimas gracias por confiar en nosotros.
+                    </p>
+                </div>
+            </div>
+
+            <div class="bg-zinc-900 rounded-2xl overflow-hidden shadow-lg hover:-translate-y-2 transition duration-300">
+                <img src="./IMG/clientes destacados/haracakikooficial.jpg"
+                    alt="Cliente"
+                    class="w-full h-72 object-cover">
+
+                <div class="p-6 text-center">
+                    <h3 class="text-2xl font-bold text-white">haracakikooficial</h3>
+                    <p class="text-blue-500 mt-2">HONDA CIVIC 2020</p>
+                    <p class="text-gray-400 mt-4">
+                        Gracias a nuestro cliente @haracakikooficial por confiar y adquirir Su nuevo Honda Civic 2020 full Gracias por la confianza disfrútalo Broth
+                    </p>
+                </div>
+            </div>
+
+            <div class="bg-zinc-900 rounded-2xl overflow-hidden shadow-lg hover:-translate-y-2 transition duration-300">
+                <img src="./IMG/clientes destacados/anabellebratini.jpg"
+                    alt="Cliente"
+                    class="w-full h-72 object-cover">
+
+                <div class="p-6 text-center">
+                    <h3 class="text-2xl font-bold text-white">Anabelle Bratini</h3>
+                    <p class="text-blue-500 mt-2">HONDA CIVIC</p>
+                    <p class="text-gray-400 mt-4">
+                        Gracias a @yailinlamasviral por elegirnos para esta hermosa sorpresa & Bendiciones @kiikaaaa_ & Muchas felicitaciones en tu día, que Dios te lo bendiga & lo disfrute mucho de parte de tu dealer favorito!
+
+                    </p>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<section class="py-16 bg-zinc-950">
+
+    <h2 class="text-4xl font-bold text-center text-white mb-10">
+        Explora por marca
+    </h2>
+
+    <div class="relative max-w-7xl mx-auto">
+
+        <!-- Botnn Izquierdo -->
+        <button id="prev"
+            class="absolute left-0 top-1/2 -translate-y-1/2 z-20 bg-blue-600 hover:bg-blue-700 text-white w-12 h-12 rounded-full">
+            &#10094;
+        </button>
+        
+        <!-- Contenedor -->
+        <div class="overflow-hidden mx-16">
+
+            <div id="carousel"
+                class="flex gap-8 transition-transform duration-500 ease-in-out">
+
+                <!-- Marca -->
+                <div class="min-w-45 bg-white rounded-xl p-6 flex justify-center items-center">
+                    <img src="./IMG/marcas/chevrolet.png" class="h-16 object-contain">
+                </div>
+
+                <div class="min-w-45 bg-white rounded-xl p-6 flex justify-center items-center">
+                    <img src="./IMG/marcas/ford.png" class="h-16 object-contain">
+                </div>
+
+                <div class="min-w-45 bg-white rounded-xl p-6 flex justify-center items-center">
+                    <img src="./IMG/marcas/honda.png" class="h-16 object-contain">
+                </div>
+
+                <div class="min-w-45 bg-white rounded-xl p-6 flex justify-center items-center">
+                    <img src="./IMG/marcas/hyundai.png" class="h-16 object-contain">
+                </div>
+
+                <div class="min-w-45 bg-white rounded-xl p-6 flex justify-center items-center">
+                    <img src="./IMG/marcas/jeep.png" class="h-16 object-contain">
+                </div>
+
+                <div class="min-w-45 bg-white rounded-xl p-6 flex justify-center items-center">
+                    <img src="./IMG/marcas/kia.png" class="h-16 object-contain">
+                </div>
+
+                <div class="min-w-45 bg-white rounded-xl p-6 flex justify-center items-center">
+                    <img src="./IMG/marcas/lexus.png" class="h-16 object-contain">
+                </div>
+
+                <div class="min-w-45 bg-white rounded-xl p-6 flex justify-center items-center">
+                    <img src="./IMG/marcas/mazda.png" class="h-16 object-contain">
+                </div>
+
+                <div class="min-w-45 bg-white rounded-xl p-6 flex justify-center items-center">
+                    <img src="./IMG/marcas/mercedes_benz.png" class="h-16 object-contain">
+                </div>
+
+                <div class="min-w-45 bg-white rounded-xl p-6 flex justify-center items-center">
+                    <img src="./IMG/marcas/nissan.png" class="h-16 object-contain">
+                </div>
+
+                <div class="min-w-45 bg-white rounded-xl p-6 flex justify-center items-center">
+                    <img src="./IMG/marcas/porsche.png" class="h-16 object-contain">
+                </div>
+
+                <div class="min-w-45 bg-white rounded-xl p-6 flex justify-center items-center">
+                    <img src="./IMG//marcas/tesla.png" class="h-16 object-contain">
+                </div>
+
+                <div class="min-w-45 bg-white rounded-xl p-6 flex justify-center items-center">
+                    <img src="./IMG/marcas/toyota.png" class="h-16 object-contain">
+                </div>
+
+                <div class="min-w-45 bg-white rounded-xl p-6 flex justify-center items-center">
+                    <img src="./IMG/marcas/volkswagen.png" class="h-16 object-contain">
+                </div>
+
+                <div class="min-w-45 bg-white rounded-xl p-6 flex justify-center items-center">
+                    <img src="./IMG/marcas/volvo.png" class="h-16 object-contain">
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Boton Derecho -->
+        <button id="next"
+            class="absolute right-0 top-1/2 -translate-y-1/2 z-20 bg-blue-600 hover:bg-blue-700 text-white w-12 h-12 rounded-full">
+            &#10095;
+        </button>
+
+    </div>
+
+</section>
+
+
+
+    
+
+   <!-- FOOTER -->
+<footer class="bg-zinc-900 border-t border-zinc-800">
+
+    <div class="max-w-7xl mx-auto px-6 py-16">
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10">
+
+            <!-- Logo -->
+            <div>
+
+                <img src="./IMG/logo/logo.png"
+                    alt="WALMOL Auto Import"
+                    class="w-44 mb-6">
+
+                <p class="text-gray-400 leading-7">
+                    En WALMOL Auto Import nos especializamos en la importación y venta de vehículos de alta calidad, ofreciendo confianza, seguridad y un excelente servicio a nuestros clientes.
+                </p>
+
+            </div>
+
+            <!-- Enlaces -->
+            <div>
+
+                <h3 class="text-white text-2xl font-bold mb-6">
+                    Enlaces
+                </h3>
+
+                <ul class="space-y-3">
+
+                    <li>
+                        <a href="./index.html" class="text-gray-400 hover:text-blue-500 transition">
+                            Inicio
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="./nosotros.html" class="text-gray-400 hover:text-blue-500 transition">
+                            Nosotros
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="./vehiculos.html" class="text-gray-400 hover:text-blue-500 transition">
+                            Vehículos
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="./financiamiento.html" class="text-gray-400 hover:text-blue-500 transition">
+                            Financiamiento
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="./Contactos.html" class="text-gray-400 hover:text-blue-500 transition">
+                            Contacto
+                        </a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+            <!-- Contacto -->
+            <div>
+
+                <h3 class="text-white text-2xl font-bold mb-6">
+                    Contacto
+                </h3>
+
+                <div class="space-y-4 text-gray-400">
+
+                    <p>📍República Dominicana, Santo Domingo este , Dirección, Calle 23 esquina arezo local #16 Alma Rosa 2da.</p>
+
+                    <p>📞 +1 (809) 792 0357</p>
+
+                    <p>🕒 Lun - Sab: 8:00 AM - 6:00 PM</p>
+
+                </div>
+
+            </div>
+
+            <!-- Redes Sociales -->
+            <div>
+
+                <h3 class="text-white text-2xl font-bold mb-6">
+                    Síguenos
+                </h3>
+
+                <p class="text-gray-400 mb-6">
+                    Mantente al día con nuestras nuevas llegadas y promociones.
+                </p>
+
+                <div class="flex gap-4">
+
+                    <a href="https://www.instagram.com/warmolluciano/" target="_blank">
+                        <i><img src="./IMG/iconos/icons8-instagram-50.png" alt="icono de instragran" class="hover:zoom-105"></i>
+                    </a>
+
+                    <a href="https://www.tiktok.com/@walmolluciano?_r=1" target="_blank">
+                        <i><img src="./IMG/iconos/icons8-tik-tok-50.png" alt="icono de tik tok" class="hover:zoom-105"></i>
+                    </a>
+
+                    <a href="https://wa.me/18492655703" target="_blank">
+                        <i><img src="./IMG/iconos/icons8-whatsapp-50.png" alt="icono de whatsapp" class="hover:zoom-105"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- Copyright -->
+    <div class="border-t border-zinc-800">
+
+        <div class="max-w-7xl mx-auto px-6 py-6 flex flex-col md:flex-row justify-between items-center">
+
+            <p class="text-gray-500 text-center md:text-left">
+                © 2026 WALMOL Auto Import. Todos los derechos reservados.
+            </p>
+        </div>
+
+    </div>
+
+</footer>
+
+
+
+
+<script src="./JS/main.js"></script>
+</body>
+</html>

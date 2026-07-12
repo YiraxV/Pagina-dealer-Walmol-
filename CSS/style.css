@@ -1,0 +1,84 @@
+
+
+h1 {
+    background: linear-gradient(90deg, #433798 20%, #1a1423 60%);
+    background-clip: text;
+    color: transparent;
+}
+
+
+/* Texto */
+
+.animate-left{
+    opacity: 0;
+    transform: translateX(-80px);
+    animation: slideLeft .9s ease forwards;
+}
+
+/* Imagen */
+
+.animate-right{
+    opacity: 0;
+    transform: translateX(80px);
+    animation: slideRight .9s ease forwards;
+}
+
+/* Retraso para el párrafo */
+
+.animate-delay-1{
+    opacity: 0;
+    animation: fadeUp .8s ease forwards;
+    animation-delay: .4s;
+}
+
+/* Retraso para los botones */
+
+.animate-delay-2{
+    opacity: 0;
+    animation: fadeUp .8s ease forwards;
+    animation-delay: .8s;
+}
+
+/*KEYFRAMES*/
+
+@keyframes slideLeft{
+
+    from{
+        opacity: 0;
+        transform: translateX(-80px);
+    }
+
+    to{
+        opacity: 1;
+        transform: translateX(0);
+    }
+
+}
+
+@keyframes slideRight{
+
+    from{
+        opacity: 0;
+        transform: translateX(80px);
+    }
+
+    to{
+        opacity: 1;
+        transform: translateX(0);
+    }
+
+}
+
+@keyframes fadeUp{
+
+    from{
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to{
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
